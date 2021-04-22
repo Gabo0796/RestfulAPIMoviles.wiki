@@ -3,5 +3,4 @@ Esta tarea tiene como objetivo la creación de una RESTful Api con PostgreSQL en
 1. [Instalación y Configuración PostgreSQL](https://github.com/Gabo0796/RestfulAPIMoviles/wiki/Intalando-y-Configurando-PostgreSQL)
 1. [Instalación de Node JS](https://github.com/Gabo0796/RestfulAPIMoviles/wiki/Intalaci%C3%B3n-de-Nodejs-y-Express)
 1. [Creando la base de datos PostgreSQL](https://github.com/Gabo0796/RestfulAPIMoviles/wiki/Creando-la-base-de-datos-en-PostgreSQL)
-1. [Conectando la base de datos desde Node JS](https://github.com/SFlores09/TareaBD-RESTfulAPI/wiki/4.-Conectando-la-base-de-datos-desde-Node-JS)
-1. [Pruebas](https://github.com/SFlores09/TareaBD-RESTfulAPI/wiki/5.-Pruebas)
+1. [Conectando la base de datos desde Node JS](https://github.com/Gabo0796/RestfulAPIMoviles/wiki/Conectando-PostgreSQL-desde-Nodejs)
