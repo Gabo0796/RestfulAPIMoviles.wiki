@@ -20,8 +20,8 @@ También convendrá instalar `npm`, que es el administrador de paquetes de NodeJ
 ```
 sudo apt-get install npm
 ```
-# Instalación de Pg
-Pg es un framework para NodeJs que proporciona funcionalidades como enrutamiento, opciones para gestionar sesiones y cookie entre otras cosas. Para instalar pg se deben ejecutar los siguientes pasos.
+# Instalación de Express
+Express es un framework para NodeJs que proporciona funcionalidades como enrutamiento, opciones para gestionar sesiones y cookie entre otras cosas. Para instalar Express se deben ejecutar los siguientes pasos.
 
 Primero, se debe crear un directorio que contenga la aplicación, éste se convertirá en la dirección de trabajo.
 ```
@@ -38,6 +38,17 @@ El anterior comando solicita varios elementos como, por ejemplo, el nombre, la v
 Especifique `app.js` o el nombre que desee para el archivo principal. Si desea que sea index.js, pulse enter.
 
 A continuación, instale Express en el directorio y guárdelo en la lista de dependeicias. Por ejemplo 
+```
+npm install Express --save
+```
+
+Si desea instalarlo temporalmente, omita la opción --save
+``` 
+npm install Express
+```
+# Instalación de pg
+Pg es un framework para NodeJs que proporciona funcionalidades para conectarse a bases de datos postgreSQL. Para instalar pg se deben ejecutar los siguientes pasos.
+
 ```
 npm install pg --save
 ```
