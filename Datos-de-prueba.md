@@ -1,0 +1,1 @@
+![pruebaCurl](https://github.com/Gabo0796/RestfulAPIMoviles/blob/main/Prueba%20CURL)
